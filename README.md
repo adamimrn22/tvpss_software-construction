@@ -1,14 +1,6 @@
 
 # TVPSS Information Management System
 
-### Team Name: **Bit Buddies**
-
-#### Team Members:
-- **Hafiy Daniel** (Leader)
-- **Auni Najwa**
-- **Muhammad Aiman Haiqal**
-- **Syed Muhammad Naufal**
-
 ---
 
 ## 📌 **Project Overview**
